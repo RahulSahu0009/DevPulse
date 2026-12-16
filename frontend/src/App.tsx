@@ -1,9 +1,11 @@
-function App() {
 
+function App() {
   return (
-    <>
-      <h1>OSS Contribution Tracker</h1>
-    </>
+    <main className="p-8">
+      <h1 className="text-3xl font-bold text-blue-600">
+        OSS Contribution Tracker
+      </h1>
+    </main>
   )
 }
 
