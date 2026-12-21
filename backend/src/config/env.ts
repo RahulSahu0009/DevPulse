@@ -10,7 +10,7 @@ const envSchema = z.object({
     "test"
   ]),
 
-  PORT: z.number().int().positive(),
+  PORT: z.coerce.number().int().positive(),
 
   CLIENT_URL: z.url(),
 
@@ -35,9 +35,12 @@ const result = envSchema.safeParse(process.env);
 if (!result.success) {
   console.error("Invalid environment variables:");
 
-  console.error(result.error.flatten().fieldErrors);
+  console.error(
+    z.flattenError(result.error).fieldErrors
+    //z.flattenError() converts Zod's validation errors into an organized object
+  );
 
-  process.exit(1);
+  process.exit(1);  // It immediately terminates the application with a non-zero exit code, indicating failure.
 }
 
 export const env = result.data;
