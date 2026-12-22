@@ -23,11 +23,11 @@ const envSchema = z.object({
     .length(64) 
     .regex(/^[0-9a-fA-F]{64}$/),
 
-  GITHUB_CLIENT_ID: z.string().min(1),
+  // GITHUB_CLIENT_ID: z.string().min(1),
 
-  GITHUB_CLIENT_SECRET: z.string().min(1),
+  // GITHUB_CLIENT_SECRET: z.string().min(1),
 
-  GITHUB_CALLBACK_URL: z.url()
+  // GITHUB_CALLBACK_URL: z.url()
 });
 
 const result = envSchema.safeParse(process.env);
