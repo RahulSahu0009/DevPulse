@@ -10,13 +10,13 @@ export class AppError extends Error {
   public readonly code: string;
   public readonly details?: unknown;
 
-  constructor(message: string, options: AppErrorOptions) {
+  constructor(statusCode: number, code: string, message: string, details?: unknown) {
     super(message);
 
     this.name = "AppError";
-    this.statusCode = options.statusCode;
-    this.code = options.code;
-    this.details = options.details;
+    this.statusCode = statusCode;
+    this.code = code;
+    this.details = details;
 
     Object.setPrototypeOf(this, new.target.prototype);
   }
