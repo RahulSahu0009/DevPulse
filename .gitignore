@@ -2,7 +2,36 @@
 node_modules/
 dist/
 
+.envgitignore
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Test coverage and reports
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
 .env.*
 !.env.example
 
