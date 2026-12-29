@@ -4,9 +4,13 @@
     "target": "es2023",
     "lib": ["ES2023", "DOM"],
     "module": "esnext",
-    "types": ["vite/client"],
+    "types": [
+      "vite/client",   // Enables Vite types in the project
+      "vitest/globals" // Enables Vitest types in the project
+    ],
     "allowArbitraryExtensions": true,
     "skipLibCheck": true,
+
 
     "strict": true,
     "paths": {

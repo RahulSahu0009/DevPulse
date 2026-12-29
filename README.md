@@ -29,3 +29,9 @@ backend/
 ├── node_modules/
 ├── package.json
 └── tsconfig.json
+
+
+## Testing
+
+- `npm test` - Run all tests once
+- `npm run test:watch` - Run tests in watch mode (re-run on changes)
